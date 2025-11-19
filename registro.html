@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <h2>Formulario de Registro</h2>
+
+    <form>
+      <div>
+        <input type="text" name="nombre" placeholder="Nombre" />
+      </div>
+
+      <div>
+        <select name="tipoDocumento">
+          <option>Cédula</option>
+          <option>Tarjeta de identidad</option>
+          <option>Pasaporte</option>
+        </select>
+      </div>
+
+      <div>
+        <input
+          type="text"
+          name="numeroDocumento"
+          placeholder="Número de documento"
+        />
+      </div>
+
+      <div>
+        <input type="radio" name="sexo" value="M" /> Masculino
+        <input type="radio" name="sexo" value="F" /> Femenino
+        <input type="radio" name="sexo" value="O" /> Otro
+      </div>
+
+      <div>
+        <input type="number" name="telefono" placeholder="Número de teléfono" />
+      </div>
+
+      <div>
+        <input type="email" name="correo" placeholder="Correo" />
+      </div>
+
+      <div>
+        <input type="text" name="direccion" placeholder="Dirección" />
+      </div>
+
+      <div>
+        <input type="date" name="fechaNacimiento" />
+      </div>
+
+      <div>
+        <textarea name="comentarios" placeholder="Comentarios"></textarea>
+      </div>
+
+      <div>
+        <button>Enviar</button>
+      </div>
+    </form>
+
+</body>
+</html>
